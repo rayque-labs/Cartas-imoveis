@@ -1,0 +1,33 @@
+(()=>{"use strict";
+const root=document.documentElement;
+const preference=window.matchMedia("(prefers-reduced-motion: reduce)");
+if(preference.matches||!("IntersectionObserver" in window))return;
+const targets=[];
+const add=(selector,stagger=0)=>document.querySelectorAll(selector).forEach((el,i)=>{if(targets.includes(el))return;el.style.setProperty("--motion-delay",Math.min(i%4*stagger,180)+"ms");targets.push(el);});
+add("main .section-head");
+add(".solution-card",60);
+add(".statement-grid > *",55);
+add(".steps article",45);
+add(".about-art,.about-copy",70);
+add(".planner-form,.planner-result",65);
+add(".knowledge-card",45);
+add(".knowledge-foot");
+add(".comparison > .container > h2,.comparison > .container > .kicker");
+add(".compare-grid article",80);
+add(".compare-disclaimer");
+add(".trust-grid > div",65);
+add(".faq-grid > div:first-child");
+add(".faq-list details",25);
+add(".contact-grid > div,.contact-grid > form",65);
+const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("motion-visible");observer.unobserve(e.target);}});},{threshold:0,rootMargin:"0px 0px 12% 0px"});
+targets.forEach(el=>{el.classList.add("motion-reveal");if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add("motion-visible");else observer.observe(el);});
+document.querySelectorAll(".hero-copy > *").forEach((el,i)=>el.style.setProperty("--hero-delay",Math.min(i*95,380)+"ms"));
+root.classList.add("motion-on");
+document.addEventListener("focusin",e=>{const el=e.target.closest?.(".motion-reveal");if(el){el.classList.add("motion-visible");observer.unobserve(el);}});
+const progress=document.querySelector(".reading-progress span");
+let pending=false;
+function paint(){pending=false;const max=document.documentElement.scrollHeight-window.innerHeight;if(progress)progress.style.transform="scaleX("+Math.max(0,Math.min(1,max>0?window.scrollY/max:0))+")";}
+function schedule(){if(!pending){pending=true;requestAnimationFrame(paint);}}
+window.addEventListener("scroll",schedule,{passive:true});window.addEventListener("resize",schedule,{passive:true});window.addEventListener("load",schedule);schedule();
+preference.addEventListener?.("change",e=>{if(e.matches){observer.disconnect();root.classList.remove("motion-on");targets.forEach(el=>el.classList.add("motion-visible"));}});
+})();

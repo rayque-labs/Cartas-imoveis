@@ -183,3 +183,26 @@ form small,form small a{color:#c2cee0}
 .form-heading span:last-child{color:#d4a441}
 .whatsapp-float{background:#25d366}
 @media(max-width:760px){.logo .vorian-logo{width:42px;height:42px}.nav nav{background:#061329;border-color:#30466a}}
+
+/* Motion design — progressive enhancement; all content remains available without JS. */
+.reading-progress{position:fixed;top:0;left:0;width:100%;height:3px;background:transparent;pointer-events:none;z-index:100;display:none}
+.motion-on .reading-progress{display:block}.reading-progress span{display:block;height:100%;background:#d4a441;transform:scaleX(0);transform-origin:left}
+main section[id]{scroll-margin-top:90px}
+.motion-on .motion-reveal{opacity:0;translate:0 22px;transition:opacity .65s ease,translate .75s cubic-bezier(.22,.8,.24,1);transition-delay:var(--motion-delay,0ms)}
+.motion-on .motion-reveal.motion-visible,.motion-on .motion-reveal:focus-within,.motion-on .motion-reveal:target{opacity:1;translate:0 0}
+.motion-on .hero-copy>*{animation:hero-arrive .75s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--hero-delay,0ms)}
+.motion-on .hero-visual{animation:hero-arrive .95s .15s cubic-bezier(.2,.7,.2,1) both}
+.motion-on .visual-photo{animation:photo-settle 1.8s cubic-bezier(.2,.7,.2,1) both}
+.motion-on .hero-scroll span{display:inline-block;animation:scroll-hint 2.4s ease-in-out 3}
+.motion-on .section-head h2 em{background-image:linear-gradient(#d4a441,#d4a441);background-repeat:no-repeat;background-position:0 100%;background-size:0 1px;transition:background-size .8s .2s ease}
+.motion-on .section-head.motion-visible h2 em{background-size:100% 1px}
+.motion-on .steps article .step-index{transition:color .5s;transition-delay:var(--motion-delay,0ms)}
+.motion-on .steps article.motion-visible .step-index{color:#f0d27a}
+.solution-photo{transition:filter .45s ease}
+@media(hover:hover){.solution-card:hover .solution-photo{filter:brightness(1.12) saturate(1.06)}.button span{transition:translate .2s ease}.button:hover span{translate:3px -2px}}
+.motion-on .planner-result.has-result #planner-personalized:not([hidden]){animation:hero-arrive .5s ease both}
+@keyframes hero-arrive{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes photo-settle{from{scale:1.045}to{scale:1}}
+@keyframes scroll-hint{0%,100%{translate:0 0}50%{translate:0 4px}}
+@media(max-width:760px){main section[id]{scroll-margin-top:74px}.hero-scroll{display:inline-flex;align-items:center;gap:7px;margin-left:auto}.motion-on .motion-reveal{translate:0 14px}.motion-on .motion-reveal.motion-visible,.motion-on .motion-reveal:focus-within{translate:0 0}}
+@media(prefers-reduced-motion:reduce){.reading-progress{display:none!important}.motion-on .motion-reveal{opacity:1;translate:none;transition:none}.motion-on .hero-copy>*,.motion-on .hero-visual,.motion-on .visual-photo,.motion-on .hero-scroll span,.motion-on .planner-result.has-result #planner-personalized:not([hidden]){animation:none}.motion-on .section-head h2 em{background-size:100% 1px;transition:none}}
