@@ -16,3 +16,6 @@ Conecte este repositório à Vercel. Framework: Other. Build command: vazio. Out
 
 ## Atenção
 Verifique dados de contato, documentação e requisitos legais e de publicidade antes de anunciar. O formulário não armazena leads automaticamente.
+
+## Hero cinematográfico
+A abertura usa React, Vite, Tailwind CSS (prefixo tw- para preservar o CSS existente) e Lucide. Execute `npm install` e `npm run dev`; `npm run build` gera `dist/` com as páginas principal e de privacidade. O vídeo externo e a fonte de demonstração foram fornecidos como referência; confirme autorização comercial e disponibilidade antes de campanhas. A foto existente serve de fallback. As três etapas substituem métricas não comprovadas.

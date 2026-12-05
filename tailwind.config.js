@@ -1,0 +1,1 @@
+export default {content:['./index.html','./App.tsx','./main.tsx'],prefix:'tw-',corePlugins:{preflight:false},theme:{extend:{fontFamily:{podium:['FSP DEMO - PODIUM Sharp 4.11','Impact','Arial Narrow','sans-serif'],inter:['Inter','DM Sans','sans-serif']}}},plugins:[]};
