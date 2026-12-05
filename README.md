@@ -1,8 +1,9 @@
-# Cartas Imóveis
+# Vorian
 
 Site estático responsivo de apresentação e captação de contatos para cartas de crédito imobiliário.
 
 ## Arquivos
+- `vorian-logo.webp`: logotipo original fornecido pelo proprietário, otimizado para web
 - `index.html`: página principal
 - `style.css`: estilos
 - `app.js`: formulário que abre mensagem no WhatsApp
