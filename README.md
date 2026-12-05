@@ -22,3 +22,6 @@ Verifique dados de contato, documentação e requisitos legais e de publicidade 
 
 ## Simulador e guia
 Simulação hipotética: entrada e saldo são percentuais independentes do crédito; parcela média = saldo / meses. Não é cotação. Guia horizontal com scroll nativo, setas, teclado e suporte a movimento reduzido.
+
+## Estilos e domínio
+As páginas incorporam a folha de estilos para tolerar falhas no carregamento de CSS. Ao modificar style.css, sincronize o bloco vorian-styles em ambas as páginas. Scripts e logotipo usam caminhos absolutos.
