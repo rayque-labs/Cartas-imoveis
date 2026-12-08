@@ -241,7 +241,92 @@ main section[id]{scroll-margin-top:90px}
 @media(max-width:760px){.credit-sim-grid{grid-template-columns:1fr}.journey-track{grid-auto-columns:86%;gap:12px}.journey-card{padding:24px;min-height:300px}.journey-hint{font-size:9px}.sim-metrics>div{padding:14px 10px}.motion-on .motion-reveal{translate:0 14px}.motion-on .motion-reveal.motion-visible,.motion-on .motion-reveal:focus-within{translate:0 0}}
 @media(prefers-reduced-motion:reduce){.motion-on .motion-reveal{opacity:1;translate:none;transition:none}.motion-on .sim-metrics strong.sim-updated{animation:none}.journey-progress span,.sim-cost-bar span{transition:none}.motion-on .solution-card .solution-photo,.motion-on .about-art .vorian-emblem{scale:1;transition:none}}
 
-</style><link rel="icon" type="image/webp" href="/vorian-logo.webp"><link rel="stylesheet" href="/catalog.css?v=20261207-3"></head>
+</style><link rel="icon" type="image/webp" href="/vorian-logo.webp"><style id="vorian-catalog-style">
+.vc-section{background:radial-gradient(ellipse at 80% 10%,#172e51 0,transparent 45%),#071224;color:#f8f8f6;scroll-margin-top:100px;--vc-gold:#d4a441;--vc-muted:#b2c0d3}
+.vc-section .kicker,.vc-section em{color:var(--vc-gold)}
+.vc-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:26px}
+.vc-heading h2{max-width:770px}
+.vc-heading p{max-width:365px;color:var(--vc-muted);line-height:1.7;margin:0}
+.vc-note{border-left:2px solid var(--vc-gold);padding:10px 15px;color:var(--vc-muted);font-size:13px;line-height:1.65;margin:20px 0}
+.vc-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:20px;border:1px solid #2d4565;border-radius:16px;background:#101f36;box-shadow:none;color:#fff}
+.vc-filters label{color:#c4d1e1;font-size:12px}
+.vc-filters input,.vc-filters select{min-height:44px;border-radius:8px;border:1px solid #3a5273;background:#08162b;color:white;padding:11px;width:100%}
+.vc-filter-actions{display:flex;gap:10px;align-items:end}
+.vc-filter-actions button,.vc-toolbar button,.vc-pages button,.vc-share{border:1px solid #415777;color:#f4f4f4;background:#142944;border-radius:8px;padding:10px 14px;min-height:44px;font-weight:700;font-size:13px}
+.vc-filter-actions button:hover,.vc-toolbar button:hover,.vc-pages button:hover,.vc-share:hover{border-color:var(--vc-gold)}
+.vc-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 16px}
+.vc-toolbar p{margin:0;color:var(--vc-muted);font-size:13px}
+.vc-switch{display:flex;gap:6px}
+.vc-switch button[aria-pressed=true]{background:var(--vc-gold);color:#071224;border-color:var(--vc-gold)}
+.vc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:1400px}
+.vc-card{position:relative;min-width:0;padding:24px;border:1px solid #395273;border-radius:18px;background:linear-gradient(138deg,#1b3151,#0a172b 62%);box-shadow:0 14px 32px #0004;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;scroll-margin-top:125px;transform-style:preserve-3d;overflow-wrap:anywhere}
+.vc-card:focus-within{border-color:var(--vc-gold)}
+@media(hover:hover) and (pointer:fine){.vc-grid:not(.vc-list) .vc-card:hover{transform:translateY(-5px) rotateX(3deg) rotateY(-3deg);box-shadow:10px 18px 35px #0006;border-color:var(--vc-gold)}}
+.vc-card-head{display:flex;align-items:start;justify-content:space-between;gap:12px;min-height:44px}
+.vc-brand{font:800 14px Manrope,sans-serif;color:#fff;display:flex;align-items:center;gap:8px}
+.vc-brand img{max-width:90px;max-height:36px;object-fit:contain}
+.vc-segment{font-size:11px;color:#e7c77d;letter-spacing:.07em;text-transform:uppercase}
+.vc-credit-label{font-size:12px;color:var(--vc-muted);margin:18px 0 5px}
+.vc-credit{font:800 clamp(23px,2.5vw,34px)/1.1 Manrope,sans-serif;color:#f2d18a;letter-spacing:-.035em;margin:0 0 19px}
+.vc-metrics{display:grid;gap:10px;border-top:1px solid #415777;padding-top:15px;margin:0 0 12px}
+.vc-metrics div{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.vc-metrics dt{font-size:12px;color:var(--vc-muted)}.vc-metrics dd{font-size:14px;font-weight:700;margin:0;text-align:right}
+.vc-card details{border-top:1px solid #415777;padding:12px 0;color:var(--vc-muted);font-size:12px}
+.vc-card summary{cursor:pointer;color:#f2d18a;font-weight:700}
+.vc-card details .vc-metrics{border:0;padding-top:12px}
+.vc-card-actions{display:flex;gap:8px;align-items:stretch;margin-top:8px}
+.vc-interest{display:flex;justify-content:center;align-items:center;flex:1;min-height:44px;padding:10px;border-radius:8px;background:var(--vc-gold);color:#071224;font-size:13px;font-weight:800;text-align:center}
+.vc-share{flex:0 0 auto;padding:8px 11px}
+.vc-reference{font-size:10px;color:var(--vc-muted);line-height:1.55;margin:12px 0 0}
+.vc-pages{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:24px;color:var(--vc-muted);font-size:13px}
+.vc-pages button:disabled{opacity:.4;cursor:default}
+.vc-list{grid-template-columns:1fr}
+.vc-list .vc-card{display:grid;grid-template-columns:minmax(160px,1fr) minmax(200px,1fr) minmax(200px,1fr);column-gap:22px;align-items:center}
+.vc-list .vc-card-head,.vc-list .vc-credit-label,.vc-list .vc-credit{grid-column:1}
+.vc-list .vc-metrics{grid-column:2;grid-row:1/4;border:0}
+.vc-list details{grid-column:3;grid-row:1/3}.vc-list details .vc-metrics{display:grid}
+.vc-list .vc-card-actions{grid-column:3;grid-row:3}.vc-list .vc-reference{grid-column:1/-1}
+.vc-empty{grid-column:1/-1;padding:36px;text-align:center;border:1px dashed #415777;border-radius:12px;color:var(--vc-muted)}
+.vc-card:target{border-color:var(--vc-gold);outline:2px solid var(--vc-gold)}
+@media(max-width:1000px){.vc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vc-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.vc-list{grid-template-columns:1fr}.vc-list .vc-card{display:block}}
+@media(max-width:620px){.vc-heading{display:block}.vc-heading p{margin-top:16px}.vc-grid{grid-template-columns:1fr}.vc-card{padding:20px}.vc-filters{padding:14px;gap:9px}.vc-toolbar{flex-wrap:wrap}.vc-credit{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.vc-card{transition:none!important;transform:none!important}}
+
+/* Category shortcuts and centered 3D deck; list/grid remain available. */
+.vc-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 16px}
+.vc-categories button{display:grid;text-align:left;gap:8px;padding:18px 20px;min-height:85px;border:1px solid #395273;border-radius:14px;background:linear-gradient(125deg,#19314e,#0d1d33);color:#f8f8f6;transition:border-color .2s,background .2s}
+.vc-categories button span{font-size:13px;color:#b2c0d3}.vc-categories button strong{font:800 22px Manrope,sans-serif}
+.vc-categories button[aria-pressed=true]{background:linear-gradient(125deg,#3a342a,#13233a);border-color:#d4a441}.vc-categories button[aria-pressed=true] strong{color:#f2d18a}
+.vc-categories button:hover{border-color:#d4a441}
+.vc-carousel{--deck-width:clamp(276px,44vw,370px);position:relative;display:flex;align-items:stretch;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:24px max(8px,calc((100% - var(--deck-width))/2));scrollbar-width:thin;scrollbar-color:#50627a #09162a;overscroll-behavior-x:contain;scroll-padding-inline:0}
+.vc-carousel .vc-card{flex:0 0 var(--deck-width);max-width:100%;scroll-snap-align:center;min-height:355px;transform-origin:center center;transform:perspective(850px) rotateY(8deg) scale(.94);opacity:.78;transition:transform .24s ease,opacity .24s ease,border-color .24s ease}
+.vc-carousel .vc-card.vc-left{transform:perspective(850px) rotateY(11deg) scale(.94)}
+.vc-carousel .vc-card.vc-right{transform:perspective(850px) rotateY(-11deg) scale(.94)}
+.vc-carousel .vc-card.vc-active,.vc-carousel .vc-card:focus-within,.vc-carousel .vc-card:hover{transform:perspective(850px) rotateY(0deg) scale(1);opacity:1;border-color:#d4a441}
+.vc-carousel .vc-empty{flex:0 0 100%;min-width:0}
+.vc-slide-tools{display:flex;justify-content:center;align-items:center;gap:20px;margin:10px 0 0;color:#c4d1e1}
+.vc-slide-tools button{min-width:48px;min-height:44px;border:1px solid #415777;color:#f8f8f6;background:#142944;border-radius:8px;font-size:20px}
+.vc-slide-tools button:disabled{opacity:.35;cursor:default}
+.vc-slide-tools[hidden],.vc-pages[hidden]{display:none!important}
+.vc-card-actions{flex-wrap:wrap}
+.vc-card-actions .vc-interest{min-width:125px}
+.vc-filters input::placeholder{color:#9eaec3}
+.vc-filters .vc-filter-actions{flex-wrap:wrap}
+@media(max-width:620px){.vc-categories{gap:7px}.vc-categories button{padding:12px 9px;min-height:74px}.vc-categories button span{font-size:11px}.vc-categories button strong{font-size:16px}.vc-carousel{--deck-width:min(330px,calc(100% - 26px));gap:10px;padding:16px max(8px,calc((100% - var(--deck-width))/2))}.vc-carousel .vc-card{min-height:0}.vc-filters label:first-child{grid-column:1/-1}.vc-filters input,.vc-filters select{font-size:16px}.vc-switch{width:100%}.vc-switch button{flex:1}}
+@media(prefers-reduced-motion:reduce){.vc-carousel .vc-card{transform:none!important;opacity:1;transition:none!important}.vc-categories button{transition:none}}
+
+/* Keep each deck card reachable and prevent viewport overflow. */
+.vc-carousel .vc-card{flex-shrink:0;align-self:start}
+.vc-carousel .vc-card .vc-reference{overflow-wrap:anywhere}
+.vc-list .vc-card> .vc-metrics{grid-column:2;grid-row:1/4}
+.vc-list .vc-card details .vc-metrics{grid-column:auto;grid-row:auto}
+.vc-card .vc-interest:focus-visible,.vc-switch button:focus-visible,.vc-slide-tools button:focus-visible{outline:2px solid #f2d18a;outline-offset:3px}
+.vc-section #vc-grid:focus-visible{outline:2px solid #f2d18a;outline-offset:3px}
+@media(max-width:620px){.vc-section .container{width:calc(100% - 28px)}.vc-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.vc-filters label{min-width:0}.vc-filters label:has(#vc-entry){grid-column:1/-1}.vc-filters .vc-filter-actions{grid-column:1/-1}.vc-filters .vc-filter-actions button{flex:1}.vc-carousel .vc-card{max-width:none}.vc-card .vc-share{font-size:12px}.vc-card .vc-interest{min-width:0}.vc-card-actions{flex-wrap:nowrap}}
+
+/* Server-rendered catalog: remains visible when JavaScript is unavailable. */
+.vc-section [hidden]{display:none!important}.vc-filter-panel{margin:0 0 16px;border:1px solid #395273;border-radius:12px;background:#101f36}.vc-filter-panel>summary{padding:15px 18px;color:#f2d18a;font-weight:700;cursor:pointer;font-size:14px}.vc-filter-panel .vc-filters{border:0;border-top:1px solid #395273;border-radius:0 0 12px 12px}.vc-card-actions a.vc-share{display:flex;align-items:center;justify-content:center}.vc-grid .vc-card{visibility:visible;opacity:1}.vc-carousel .vc-card:not(.vc-active){opacity:.86}.vc-section .vc-card h3{color:#f2d18a}.vc-section #vc-grid{min-width:0}.vc-section{scroll-margin-top:100px}
+</style></head>
 <body>
 <div class="reading-progress" aria-hidden="true"><span></span></div>
 <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WDXP9JKB" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
@@ -251,7 +336,7 @@ main section[id]{scroll-margin-top:90px}
 <section class="section vc-section" id="cartas" aria-labelledby="vc-title"><div class="container">
 <div class="vc-heading"><div><p class="kicker">VITRINE VORIAN / CARTAS CONTEMPLADAS</p><h2 id="vc-title">Encontre o crédito para <em>sua próxima conquista.</em></h2></div><p>Explore cartas de imóveis e veículos. Compare as condições anunciadas e consulte a Vorian antes de decidir.</p></div>
 <p class="vc-note">Seleção inicial de ofertas do estoque de 07/12/2026. Disponibilidade, contemplação e valores sujeitos à confirmação. As parcelas podem sofrer reajustes. Taxas e seguros não informados devem ser consultados.</p>
-<div class="vc-categories" aria-label="Escolha o segmento"><button type="button" data-vc-category="" aria-pressed="true"><span>Todos os créditos</span><strong id="vc-count-all">50 cartas</strong></button><button type="button" data-vc-category="Imóvel" aria-pressed="false"><span>Imóveis</span><strong id="vc-count-property">25 cartas</strong></button><button type="button" data-vc-category="Veículo" aria-pressed="false"><span>Veículos</span><strong id="vc-count-vehicle">25 cartas</strong></button></div><form id="vc-filters" class="vc-filters" aria-label="Filtrar cartas">
+<div class="vc-categories" hidden aria-label="Escolha o segmento"><button type="button" data-vc-category="" aria-pressed="true"><span>Todos os créditos</span><strong id="vc-count-all">50 cartas</strong></button><button type="button" data-vc-category="Imóvel" aria-pressed="false"><span>Imóveis</span><strong id="vc-count-property">25 cartas</strong></button><button type="button" data-vc-category="Veículo" aria-pressed="false"><span>Veículos</span><strong id="vc-count-vehicle">25 cartas</strong></button></div><details class="vc-filter-panel" id="vc-filter-panel" hidden><summary>Filtrar por valor, entrada, parcela ou administradora</summary><form id="vc-filters" class="vc-filters" aria-label="Filtrar cartas">
 <label for="vc-query">Buscar por código ou administradora<input id="vc-query" type="search" placeholder="Ex.: Volkswagen ou U3366E" maxlength="80"></label><label for="vc-segment">Segmento<select id="vc-segment"><option value="">Todos</option><option value="Imóvel">Imóveis</option><option value="Veículo">Veículos</option></select></label>
 <label for="vc-admin">Administradora<select id="vc-admin"><option value="">Todas</option></select></label>
 <label for="vc-min">Crédito mínimo (R$)<input id="vc-min" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Sem mínimo"></label>
@@ -260,10 +345,59 @@ main section[id]{scroll-margin-top:90px}
 <label for="vc-payment">Parcela máxima (R$)<input id="vc-payment" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Sem limite"></label>
 <label for="vc-sort">Ordenar<select id="vc-sort"><option value="">Seleção inicial</option><option value="credit-asc">Menor crédito</option><option value="credit-desc">Maior crédito</option><option value="entry">Menor entrada</option><option value="payment">Menor parcela</option></select></label>
 <div class="vc-filter-actions"><button type="submit">Buscar</button><button type="button" id="vc-clear">Limpar</button></div>
-</form>
-<div class="vc-toolbar"><p id="vc-status" role="status" aria-live="polite">Carregando catálogo…</p><div class="vc-switch" aria-label="Modo de visualização"><button type="button" data-vc-mode="3d" aria-pressed="true">3D</button><button type="button" data-vc-mode="grid" aria-pressed="false">Grade</button><button type="button" data-vc-mode="list" aria-pressed="false">Lista</button></div></div>
-<div id="vc-grid" class="vc-grid vc-carousel" tabindex="0" role="region" aria-label="Cartas encontradas"></div><div id="vc-slide-tools" class="vc-slide-tools"><button type="button" id="vc-slide-prev" aria-label="Carta anterior">←</button><span id="vc-slide-position" aria-live="polite">1 / 50</span><button type="button" id="vc-slide-next" aria-label="Próxima carta">→</button></div><div class="vc-pages"><button type="button" id="vc-prev" aria-label="Página anterior" disabled>← Anterior</button><span id="vc-page" aria-live="polite">1 / 1</span><button type="button" id="vc-next" aria-label="Próxima página" disabled>Próxima →</button></div>
-<noscript><p class="vc-note">Ative o JavaScript para explorar as cartas ou entre em contato pelo WhatsApp.</p></noscript>
+</form></details>
+<div class="vc-toolbar"><p id="vc-status" role="status" aria-live="polite">50 cartas na seleção • disponibilidade a confirmar</p><div class="vc-switch" hidden aria-label="Modo de visualização"><button type="button" data-vc-mode="3d" aria-pressed="false">3D</button><button type="button" data-vc-mode="grid" aria-pressed="true">Grade</button><button type="button" data-vc-mode="list" aria-pressed="false">Lista</button></div></div>
+<div id="vc-grid" class="vc-grid" tabindex="0" role="region" aria-label="Cartas encontradas"><article class="vc-card" id="carta-11418-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 25.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 7.075,00</dd></div><div><dt>Parcelamento</dt><dd>37 × R$ 830,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 30.710,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 37.785,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11418-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011418-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A025.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A07.075%2C00%0AParcelas%20informadas%3A%2037%20%C3%97%20R%24%C2%A0830%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11418-8" aria-label="Link da carta 11418-8">Link</a></div><p class="vc-reference">Ref. 11418-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-U6967L"><div class="vc-card-head"><div class="vc-brand">Volkswagen</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 55.890,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 20.576,70</dd></div><div><dt>Parcelamento</dt><dd>72 × R$ 922,90</dd></div><div><dt>Transferência</dt><dd>R$ 700,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 66.448,80</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 21.276,70</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 87.725,50</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>U6967L</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20U6967L%20da%20Volkswagen%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A055.890%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A020.576%2C70%0AParcelas%20informadas%3A%2072%20%C3%97%20R%24%C2%A0922%2C90%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-U6967L" aria-label="Link da carta U6967L">Link</a></div><p class="vc-reference">Ref. U6967L • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-U3366E"><div class="vc-card-head"><div class="vc-brand">Volkswagen</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 62.650,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 24.379,50</dd></div><div><dt>Parcelamento</dt><dd>58 × R$ 1.028,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.564,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 59.624,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 25.943,50</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 85.567,50</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>U3366E</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20U3366E%20da%20Volkswagen%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A062.650%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A024.379%2C50%0AParcelas%20informadas%3A%2058%20%C3%97%20R%24%C2%A01.028%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-U3366E" aria-label="Link da carta U3366E">Link</a></div><p class="vc-reference">Ref. U3366E • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-Y7775Z"><div class="vc-card-head"><div class="vc-brand">Serello</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 81.111,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 34.067,22</dd></div><div><dt>Parcelamento</dt><dd>93 × R$ 811,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.010,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 75.423,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 35.077,22</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 110.500,22</dd></div><div><dt>Seguro informado</dt><dd>R$ 50,00</dd></div><div><dt>Código</dt><dd>Y7775Z</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20Y7775Z%20da%20Serello%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A081.111%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A034.067%2C22%0AParcelas%20informadas%3A%2093%20%C3%97%20R%24%C2%A0811%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-Y7775Z" aria-label="Link da carta Y7775Z">Link</a></div><p class="vc-reference">Ref. Y7775Z • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-H5466J"><div class="vc-card-head"><div class="vc-brand">HS Consórcios</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 100.191,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 41.906,69</dd></div><div><dt>Parcelamento</dt><dd>77 × R$ 1.510,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.600,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 116.270,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 43.506,69</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 159.776,69</dd></div><div><dt>Seguro informado</dt><dd>R$ 102,45</dd></div><div><dt>Código</dt><dd>H5466J</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20H5466J%20da%20HS%20Cons%C3%B3rcios%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0100.191%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A041.906%2C69%0AParcelas%20informadas%3A%2077%20%C3%97%20R%24%C2%A01.510%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-H5466J" aria-label="Link da carta H5466J">Link</a></div><p class="vc-reference">Ref. H5466J • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-E5657Y"><div class="vc-card-head"><div class="vc-brand">União Catarinense</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 109.239,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 41.513,78</dd></div><div><dt>Parcelamento</dt><dd>220 × R$ 552,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.059,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 121.440,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 42.572,78</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 164.012,78</dd></div><div><dt>Seguro informado</dt><dd>R$ 77,00</dd></div><div><dt>Código</dt><dd>E5657Y</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20E5657Y%20da%20Uni%C3%A3o%20Catarinense%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0109.239%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A041.513%2C78%0AParcelas%20informadas%3A%20220%20%C3%97%20R%24%C2%A0552%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-E5657Y" aria-label="Link da carta E5657Y">Link</a></div><p class="vc-reference">Ref. E5657Y • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-V5978B"><div class="vc-card-head"><div class="vc-brand">CNP Consórcio</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 159.217,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 60.504,34</dd></div><div><dt>Parcelamento</dt><dd>182 × R$ 1.015,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.562,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 184.730,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 62.066,34</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 246.796,34</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>V5978B</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20V5978B%20da%20CNP%20Cons%C3%B3rcio%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0159.217%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A060.504%2C34%0AParcelas%20informadas%3A%20182%20%C3%97%20R%24%C2%A01.015%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-V5978B" aria-label="Link da carta V5978B">Link</a></div><p class="vc-reference">Ref. V5978B • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-P9254R"><div class="vc-card-head"><div class="vc-brand">CNP Consórcio</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 212.457,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 80.735,14</dd></div><div><dt>Parcelamento</dt><dd>182 × R$ 1.386,00</dd></div><div><dt>Transferência</dt><dd>R$ 2.083,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 252.252,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 82.818,14</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 335.070,14</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>P9254R</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20P9254R%20da%20CNP%20Cons%C3%B3rcio%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0212.457%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A080.735%2C14%0AParcelas%20informadas%3A%20182%20%C3%97%20R%24%C2%A01.386%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-P9254R" aria-label="Link da carta P9254R">Link</a></div><p class="vc-reference">Ref. P9254R • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-B2277V"><div class="vc-card-head"><div class="vc-brand">Sicoob Consórcios</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 221.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 88.530,00</dd></div><div><dt>Parcelamento</dt><dd>212 × R$ 1.230,00</dd></div><div><dt>Transferência</dt><dd>R$ 450,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 260.760,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 88.980,00</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 349.740,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>B2277V</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20B2277V%20da%20Sicoob%20Cons%C3%B3rcios%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0221.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A088.530%2C00%0AParcelas%20informadas%3A%20212%20%C3%97%20R%24%C2%A01.230%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-B2277V" aria-label="Link da carta B2277V">Link</a></div><p class="vc-reference">Ref. B2277V • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-K8485Y"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 341.348,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 143.367,96</dd></div><div><dt>Parcelamento</dt><dd>168 × R$ 2.215,00</dd></div><div><dt>Transferência</dt><dd>R$ 3.384,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 372.120,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 146.751,96</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 518.871,96</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>K8485Y</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20K8485Y%20da%20Magalu%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0341.348%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0143.367%2C96%0AParcelas%20informadas%3A%20168%20%C3%97%20R%24%C2%A02.215%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-K8485Y" aria-label="Link da carta K8485Y">Link</a></div><p class="vc-reference">Ref. K8485Y • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-G6293Z"><div class="vc-card-head"><div class="vc-brand">Gazin</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 55.147,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 21.507,94</dd></div><div><dt>Parcelamento</dt><dd>98 × R$ 578,00</dd></div><div><dt>Transferência</dt><dd>R$ 552,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 56.644,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 22.059,94</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 78.703,94</dd></div><div><dt>Seguro informado</dt><dd>R$ 44,00</dd></div><div><dt>Código</dt><dd>G6293Z</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20G6293Z%20da%20Gazin%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A055.147%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A021.507%2C94%0AParcelas%20informadas%3A%2098%20%C3%97%20R%24%C2%A0578%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-G6293Z" aria-label="Link da carta G6293Z">Link</a></div><p class="vc-reference">Ref. G6293Z • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-W4764W"><div class="vc-card-head"><div class="vc-brand">Santander</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 71.863,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 30.183,26</dd></div><div><dt>Parcelamento</dt><dd>210 × R$ 358,00</dd></div><div><dt>Transferência</dt><dd>R$ 600,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 75.180,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 30.783,26</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 105.963,26</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>W4764W</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20W4764W%20da%20Santander%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A071.863%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A030.183%2C26%0AParcelas%20informadas%3A%20210%20%C3%97%20R%24%C2%A0358%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-W4764W" aria-label="Link da carta W4764W">Link</a></div><p class="vc-reference">Ref. W4764W • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-G2692U"><div class="vc-card-head"><div class="vc-brand">HS Consórcios</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 63.940,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 24.737,90</dd></div><div><dt>Parcelamento</dt><dd>142 × R$ 520,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.000,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 73.840,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 25.737,90</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 99.577,90</dd></div><div><dt>Seguro informado</dt><dd>R$ 40,69</dd></div><div><dt>Código</dt><dd>G2692U</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20G2692U%20da%20HS%20Cons%C3%B3rcios%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A063.940%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A024.737%2C90%0AParcelas%20informadas%3A%20142%20%C3%97%20R%24%C2%A0520%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-G2692U" aria-label="Link da carta G2692U">Link</a></div><p class="vc-reference">Ref. G2692U • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-D4253M"><div class="vc-card-head"><div class="vc-brand">Sicredi</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 100.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 41.000,00</dd></div><div><dt>Parcelamento</dt><dd>176 × R$ 638,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.000,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 112.288,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 42.000,00</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 154.288,00</dd></div><div><dt>Seguro informado</dt><dd>R$ 60,00</dd></div><div><dt>Código</dt><dd>D4253M</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20D4253M%20da%20Sicredi%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0100.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A041.000%2C00%0AParcelas%20informadas%3A%20176%20%C3%97%20R%24%C2%A0638%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-D4253M" aria-label="Link da carta D4253M">Link</a></div><p class="vc-reference">Ref. D4253M • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-A8235R"><div class="vc-card-head"><div class="vc-brand">Santander</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 162.477,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 68.239,54</dd></div><div><dt>Parcelamento</dt><dd>178 × R$ 986,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.564,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 175.508,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 69.803,54</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 245.311,54</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>A8235R</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20A8235R%20da%20Santander%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0162.477%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A068.239%2C54%0AParcelas%20informadas%3A%20178%20%C3%97%20R%24%C2%A0986%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-A8235R" aria-label="Link da carta A8235R">Link</a></div><p class="vc-reference">Ref. A8235R • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11203-8"><div class="vc-card-head"><div class="vc-brand">Sicoob</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 157.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 66.920,00</dd></div><div><dt>Parcelamento</dt><dd>184 × R$ 944,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 173.696,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 240.616,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11203-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011203-8%20da%20Sicoob%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0157.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A066.920%2C00%0AParcelas%20informadas%3A%20184%20%C3%97%20R%24%C2%A0944%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11203-8" aria-label="Link da carta 11203-8">Link</a></div><p class="vc-reference">Ref. 11203-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-B2389B"><div class="vc-card-head"><div class="vc-brand">Caixa XS5</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 169.400,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 66.623,00</dd></div><div><dt>Parcelamento</dt><dd>176 × R$ 1.109,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 195.184,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 261.807,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>B2389B</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20B2389B%20da%20Caixa%20XS5%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0169.400%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A066.623%2C00%0AParcelas%20informadas%3A%20176%20%C3%97%20R%24%C2%A01.109%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-B2389B" aria-label="Link da carta B2389B">Link</a></div><p class="vc-reference">Ref. B2389B • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-W5937A"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 202.855,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 83.171,10</dd></div><div><dt>Parcelamento</dt><dd>164 × R$ 1.264,00</dd></div><div><dt>Transferência</dt><dd>R$ 2.210,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 207.296,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 85.381,10</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 292.677,10</dd></div><div><dt>Seguro informado</dt><dd>R$ 45,00</dd></div><div><dt>Código</dt><dd>W5937A</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20W5937A%20da%20Magalu%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0202.855%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A083.171%2C10%0AParcelas%20informadas%3A%20164%20%C3%97%20R%24%C2%A01.264%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-W5937A" aria-label="Link da carta W5937A">Link</a></div><p class="vc-reference">Ref. W5937A • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-N3639M"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 229.145,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 98.532,90</dd></div><div><dt>Parcelamento</dt><dd>190 × R$ 1.255,00</dd></div><div><dt>Transferência</dt><dd>R$ 2.500,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 238.450,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 101.032,90</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 339.482,90</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>N3639M</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20N3639M%20da%20Magalu%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0229.145%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A098.532%2C90%0AParcelas%20informadas%3A%20190%20%C3%97%20R%24%C2%A01.255%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-N3639M" aria-label="Link da carta N3639M">Link</a></div><p class="vc-reference">Ref. N3639M • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-Z7337U"><div class="vc-card-head"><div class="vc-brand">União Catarinense</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 240.202,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 91.704,04</dd></div><div><dt>Parcelamento</dt><dd>214 × R$ 1.413,00</dd></div><div><dt>Transferência</dt><dd>R$ 3.325,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 302.382,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 95.029,04</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 397.411,04</dd></div><div><dt>Seguro informado</dt><dd>R$ 248,00</dd></div><div><dt>Código</dt><dd>Z7337U</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20Z7337U%20da%20Uni%C3%A3o%20Catarinense%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0240.202%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A091.704%2C04%0AParcelas%20informadas%3A%20214%20%C3%97%20R%24%C2%A01.413%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-Z7337U" aria-label="Link da carta Z7337U">Link</a></div><p class="vc-reference">Ref. Z7337U • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-H2725J"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 371.215,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 159.624,30</dd></div><div><dt>Parcelamento</dt><dd>221 × R$ 1.917,00</dd></div><div><dt>Transferência</dt><dd>R$ 3.730,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 423.657,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 163.354,30</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 587.011,30</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>H2725J</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20H2725J%20da%20Magalu%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0371.215%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0159.624%2C30%0AParcelas%20informadas%3A%20221%20%C3%97%20R%24%C2%A01.917%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-H2725J" aria-label="Link da carta H2725J">Link</a></div><p class="vc-reference">Ref. H2725J • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-V9872L"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 335.200,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 147.488,00</dd></div><div><dt>Parcelamento</dt><dd>162 × R$ 2.253,00</dd></div><div><dt>Transferência</dt><dd>R$ 3.352,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 364.986,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 150.840,00</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 515.826,00</dd></div><div><dt>Seguro informado</dt><dd>R$ 114,00</dd></div><div><dt>Código</dt><dd>V9872L</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20V9872L%20da%20Porto%20Seguro%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0335.200%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0147.488%2C00%0AParcelas%20informadas%3A%20162%20%C3%97%20R%24%C2%A02.253%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-V9872L" aria-label="Link da carta V9872L">Link</a></div><p class="vc-reference">Ref. V9872L • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-Y2275R"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 382.352,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 164.411,04</dd></div><div><dt>Parcelamento</dt><dd>195 × R$ 2.224,00</dd></div><div><dt>Transferência</dt><dd>R$ 3.755,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 433.680,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 168.166,04</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 601.846,04</dd></div><div><dt>Seguro informado</dt><dd>R$ 130,00</dd></div><div><dt>Código</dt><dd>Y2275R</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20Y2275R%20da%20Magalu%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0382.352%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0164.411%2C04%0AParcelas%20informadas%3A%20195%20%C3%97%20R%24%C2%A02.224%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-Y2275R" aria-label="Link da carta Y2275R">Link</a></div><p class="vc-reference">Ref. Y2275R • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11417-8"><div class="vc-card-head"><div class="vc-brand">Santander</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 339.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 139.940,00</dd></div><div><dt>Parcelamento</dt><dd>150 × R$ 2.554,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 383.100,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 523.040,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11417-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011417-8%20da%20Santander%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0339.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0139.940%2C00%0AParcelas%20informadas%3A%20150%20%C3%97%20R%24%C2%A02.554%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11417-8" aria-label="Link da carta 11417-8">Link</a></div><p class="vc-reference">Ref. 11417-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11549-8"><div class="vc-card-head"><div class="vc-brand">Caixa XS5</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 350.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 160.000,00</dd></div><div><dt>Parcelamento</dt><dd>149 × R$ 2.361,20</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 351.818,80</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 511.818,80</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11549-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011549-8%20da%20Caixa%20XS5%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0350.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0160.000%2C00%0AParcelas%20informadas%3A%20149%20%C3%97%20R%24%C2%A02.361%2C20%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11549-8" aria-label="Link da carta 11549-8">Link</a></div><p class="vc-reference">Ref. 11549-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-Y9524T"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 506.708,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 222.953,16</dd></div><div><dt>Parcelamento</dt><dd>188 × R$ 3.204,00</dd></div><div><dt>Transferência</dt><dd>R$ 5.000,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 602.352,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 227.953,16</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 830.305,16</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>Y9524T</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20Y9524T%20da%20Porto%20Seguro%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0506.708%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0222.953%2C16%0AParcelas%20informadas%3A%20188%20%C3%97%20R%24%C2%A03.204%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-Y9524T" aria-label="Link da carta Y9524T">Link</a></div><p class="vc-reference">Ref. Y9524T • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-W9436R"><div class="vc-card-head"><div class="vc-brand">Primo Rossi</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 688.085,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 275.661,70</dd></div><div><dt>Parcelamento</dt><dd>193 × R$ 4.098,00</dd></div><div><dt>Transferência</dt><dd>R$ 6.880,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 790.914,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 282.541,70</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 1.073.455,70</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>W9436R</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20W9436R%20da%20Primo%20Rossi%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0688.085%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0275.661%2C70%0AParcelas%20informadas%3A%20193%20%C3%97%20R%24%C2%A04.098%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-W9436R" aria-label="Link da carta W9436R">Link</a></div><p class="vc-reference">Ref. W9436R • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-L2783J"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 606.885,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 260.962,70</dd></div><div><dt>Parcelamento</dt><dd>185 × R$ 3.684,00</dd></div><div><dt>Transferência</dt><dd>R$ 6.000,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 681.540,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 266.962,70</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 948.502,70</dd></div><div><dt>Seguro informado</dt><dd>R$ 300,00</dd></div><div><dt>Código</dt><dd>L2783J</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20L2783J%20da%20Porto%20Seguro%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0606.885%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0260.962%2C70%0AParcelas%20informadas%3A%20185%20%C3%97%20R%24%C2%A03.684%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-L2783J" aria-label="Link da carta L2783J">Link</a></div><p class="vc-reference">Ref. L2783J • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11339-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 1.062.500,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 479.550,00</dd></div><div><dt>Parcelamento</dt><dd>143 × R$ 7.455,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 1.066.065,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 1.545.615,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11339-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011339-8%20da%20Caixa%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A01.062.500%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0479.550%2C00%0AParcelas%20informadas%3A%20143%20%C3%97%20R%24%C2%A07.455%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11339-8" aria-label="Link da carta 11339-8">Link</a></div><p class="vc-reference">Ref. 11339-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11568-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Imóvel</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 1.400.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 629.800,00</dd></div><div><dt>Parcelamento</dt><dd>143 × R$ 9.740,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 1.392.820,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 2.022.620,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11568-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011568-8%20da%20Caixa%20(Im%C3%B3vel)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A01.400.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A0629.800%2C00%0AParcelas%20informadas%3A%20143%20%C3%97%20R%24%C2%A09.740%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11568-8" aria-label="Link da carta 11568-8">Link</a></div><p class="vc-reference">Ref. 11568-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-J8888N"><div class="vc-card-head"><div class="vc-brand">Caixa XS5</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 13.173,44</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 5.694,89</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 299,69</dd></div><div><dt>Transferência</dt><dd>R$ 88,43</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 8.691,01</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 5.783,32</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 14.474,33</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>J8888N</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20J8888N%20da%20Caixa%20XS5%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A013.173%2C44%0AEntrada%20anunciada%3A%20R%24%C2%A05.694%2C89%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A0299%2C69%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-J8888N" aria-label="Link da carta J8888N">Link</a></div><p class="vc-reference">Ref. J8888N • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-L8755T"><div class="vc-card-head"><div class="vc-brand">Itaú</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 25.400,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 10.462,00</dd></div><div><dt>Parcelamento</dt><dd>36 × R$ 578,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 20.808,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 31.270,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>L8755T</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20L8755T%20da%20Ita%C3%BA%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A025.400%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A010.462%2C00%0AParcelas%20informadas%3A%2036%20%C3%97%20R%24%C2%A0578%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-L8755T" aria-label="Link da carta L8755T">Link</a></div><p class="vc-reference">Ref. L8755T • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-N9768G"><div class="vc-card-head"><div class="vc-brand">Magalu</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 25.300,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 10.659,00</dd></div><div><dt>Parcelamento</dt><dd>56 × R$ 417,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 23.352,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 34.011,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>N9768G</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20N9768G%20da%20Magalu%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A025.300%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A010.659%2C00%0AParcelas%20informadas%3A%2056%20%C3%97%20R%24%C2%A0417%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-N9768G" aria-label="Link da carta N9768G">Link</a></div><p class="vc-reference">Ref. N9768G • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-Y8856V"><div class="vc-card-head"><div class="vc-brand">Itaú</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 29.100,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 10.773,00</dd></div><div><dt>Parcelamento</dt><dd>47 × R$ 643,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 30.221,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 40.994,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>Y8856V</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20Y8856V%20da%20Ita%C3%BA%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A029.100%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A010.773%2C00%0AParcelas%20informadas%3A%2047%20%C3%97%20R%24%C2%A0643%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-Y8856V" aria-label="Link da carta Y8856V">Link</a></div><p class="vc-reference">Ref. Y8856V • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-H7463W"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 52.130,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 21.373,60</dd></div><div><dt>Parcelamento</dt><dd>67 × R$ 783,00</dd></div><div><dt>Transferência</dt><dd>R$ 525,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 52.461,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 21.898,60</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 74.359,60</dd></div><div><dt>Seguro informado</dt><dd>R$ 22,00</dd></div><div><dt>Código</dt><dd>H7463W</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20H7463W%20da%20Porto%20Seguro%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A052.130%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A021.373%2C60%0AParcelas%20informadas%3A%2067%20%C3%97%20R%24%C2%A0783%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-H7463W" aria-label="Link da carta H7463W">Link</a></div><p class="vc-reference">Ref. H7463W • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-9342-8"><div class="vc-card-head"><div class="vc-brand">MyCon</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 43.338,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 18.506,83</dd></div><div><dt>Parcelamento</dt><dd>62 × R$ 714,30</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 44.286,60</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 62.793,43</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>9342-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%209342-8%20da%20MyCon%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A043.338%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A018.506%2C83%0AParcelas%20informadas%3A%2062%20%C3%97%20R%24%C2%A0714%2C30%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-9342-8" aria-label="Link da carta 9342-8">Link</a></div><p class="vc-reference">Ref. 9342-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11463-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 59.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 12.865,00</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 2.416,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 70.064,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 82.929,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11463-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011463-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A059.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A012.865%2C00%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A02.416%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11463-8" aria-label="Link da carta 11463-8">Link</a></div><p class="vc-reference">Ref. 11463-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11464-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 72.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 26.320,00</dd></div><div><dt>Parcelamento</dt><dd>39 × R$ 1.688,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 65.832,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 92.152,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11464-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011464-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A072.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A026.320%2C00%0AParcelas%20informadas%3A%2039%20%C3%97%20R%24%C2%A01.688%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11464-8" aria-label="Link da carta 11464-8">Link</a></div><p class="vc-reference">Ref. 11464-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-J9969C"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 64.912,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 26.614,24</dd></div><div><dt>Parcelamento</dt><dd>65 × R$ 1.088,00</dd></div><div><dt>Transferência</dt><dd>R$ 625,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 70.720,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 27.239,24</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 97.959,24</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>J9969C</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20J9969C%20da%20Porto%20Seguro%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A064.912%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A026.614%2C24%0AParcelas%20informadas%3A%2065%20%C3%97%20R%24%C2%A01.088%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-J9969C" aria-label="Link da carta J9969C">Link</a></div><p class="vc-reference">Ref. J9969C • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11262-8"><div class="vc-card-head"><div class="vc-brand">Bradesco</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 63.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 33.105,00</dd></div><div><dt>Parcelamento</dt><dd>37 × R$ 1.263,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 46.731,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 79.836,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11262-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011262-8%20da%20Bradesco%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A063.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A033.105%2C00%0AParcelas%20informadas%3A%2037%20%C3%97%20R%24%C2%A01.263%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11262-8" aria-label="Link da carta 11262-8">Link</a></div><p class="vc-reference">Ref. 11262-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-H5582F"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 73.800,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 20.914,00</dd></div><div><dt>Parcelamento</dt><dd>32 × R$ 2.292,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 73.344,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 94.258,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>H5582F</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20H5582F%20da%20Porto%20Seguro%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A073.800%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A020.914%2C00%0AParcelas%20informadas%3A%2032%20%C3%97%20R%24%C2%A02.292%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-H5582F" aria-label="Link da carta H5582F">Link</a></div><p class="vc-reference">Ref. H5582F • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-H7839J"><div class="vc-card-head"><div class="vc-brand">HS Consórcios</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 80.031,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 34.501,09</dd></div><div><dt>Parcelamento</dt><dd>78 × R$ 1.003,00</dd></div><div><dt>Transferência</dt><dd>R$ 1.200,00</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 78.234,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>R$ 35.701,09</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 113.935,09</dd></div><div><dt>Seguro informado</dt><dd>R$ 68,93</dd></div><div><dt>Código</dt><dd>H7839J</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20H7839J%20da%20HS%20Cons%C3%B3rcios%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A080.031%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A034.501%2C09%0AParcelas%20informadas%3A%2078%20%C3%97%20R%24%C2%A01.003%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-H7839J" aria-label="Link da carta H7839J">Link</a></div><p class="vc-reference">Ref. H7839J • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-P7237N"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 124.400,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 29.720,00</dd></div><div><dt>Parcelamento</dt><dd>28 × R$ 4.609,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 129.052,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 158.772,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>P7237N</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20P7237N%20da%20Porto%20Seguro%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0124.400%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A029.720%2C00%0AParcelas%20informadas%3A%2028%20%C3%97%20R%24%C2%A04.609%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-P7237N" aria-label="Link da carta P7237N">Link</a></div><p class="vc-reference">Ref. P7237N • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11428-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 90.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 18.950,00</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 3.733,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 108.257,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 127.207,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11428-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011428-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A090.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A018.950%2C00%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A03.733%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11428-8" aria-label="Link da carta 11428-8">Link</a></div><p class="vc-reference">Ref. 11428-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-J3957P"><div class="vc-card-head"><div class="vc-brand">Porto Seguro</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 86.700,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 24.202,00</dd></div><div><dt>Parcelamento</dt><dd>33 × R$ 2.709,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 89.397,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 113.599,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>J3957P</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%20J3957P%20da%20Porto%20Seguro%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A086.700%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A024.202%2C00%0AParcelas%20informadas%3A%2033%20%C3%97%20R%24%C2%A02.709%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-J3957P" aria-label="Link da carta J3957P">Link</a></div><p class="vc-reference">Ref. J3957P • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11467-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 177.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 44.995,00</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 6.660,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 193.140,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 238.135,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11467-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011467-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0177.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A044.995%2C00%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A06.660%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11467-8" aria-label="Link da carta 11467-8">Link</a></div><p class="vc-reference">Ref. 11467-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11516-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 144.200,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 53.847,00</dd></div><div><dt>Parcelamento</dt><dd>39 × R$ 3.375,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 131.625,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 185.472,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11516-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011516-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0144.200%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A053.847%2C00%0AParcelas%20informadas%3A%2039%20%C3%97%20R%24%C2%A03.375%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11516-8" aria-label="Link da carta 11516-8">Link</a></div><p class="vc-reference">Ref. 11516-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11435-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 170.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 38.750,00</dd></div><div><dt>Parcelamento</dt><dd>25 × R$ 8.208,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 205.200,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 243.950,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11435-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011435-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0170.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A038.750%2C00%0AParcelas%20informadas%3A%2025%20%C3%97%20R%24%C2%A08.208%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11435-8" aria-label="Link da carta 11435-8">Link</a></div><p class="vc-reference">Ref. 11435-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11470-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 265.500,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 64.092,50</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 10.105,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 293.045,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 357.137,50</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11470-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011470-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0265.500%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A064.092%2C50%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A010.105%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11470-8" aria-label="Link da carta 11470-8">Link</a></div><p class="vc-reference">Ref. 11470-8 • Disponibilidade a confirmar</p></article>
+<article class="vc-card" id="carta-11472-8"><div class="vc-card-head"><div class="vc-brand">Caixa</div><span class="vc-segment">Veículo</span></div><p class="vc-credit-label">Crédito anunciado</p><h3 class="vc-credit">R$ 295.000,00</h3><dl class="vc-metrics"><div><dt>Entrada</dt><dd>R$ 74.125,00</dd></div><div><dt>Parcelamento</dt><dd>29 × R$ 11.025,00</dd></div><div><dt>Transferência</dt><dd>A consultar</dd></div></dl><details><summary>Ver saldo e condições</summary><dl class="vc-metrics"><div><dt>Saldo devedor informado</dt><dd>R$ 319.725,00</dd></div><div><dt>Entrada + taxa conhecida</dt><dd>A consultar</dd></div><div><dt>Custo nominal parcial</dt><dd>R$ 393.850,00</dd></div><div><dt>Seguro informado</dt><dd>A consultar</dd></div><div><dt>Código</dt><dd>11472-8</dd></div></dl><p>Condições da seleção de 07/12/2026. Confirme disponibilidade, taxas, seguros, reajustes e aprovação da transferência.</p></details><div class="vc-card-actions"><a class="vc-interest" target="_blank" rel="noopener noreferrer" href="https://wa.me/5533998729621?text=Ol%C3%A1%2C%20Priscila!%20Vi%20a%20carta%2011472-8%20da%20Caixa%20(Ve%C3%ADculo)%20no%20site%20da%20Vorian.%0ACr%C3%A9dito%20anunciado%3A%20R%24%C2%A0295.000%2C00%0AEntrada%20anunciada%3A%20R%24%C2%A074.125%2C00%0AParcelas%20informadas%3A%2029%20%C3%97%20R%24%C2%A011.025%2C00%0AGostaria%20de%20confirmar%20a%20disponibilidade%20e%20as%20condi%C3%A7%C3%B5es%20atuais.">Tenho interesse</a><a class="vc-share" href="#carta-11472-8" aria-label="Link da carta 11472-8">Link</a></div><p class="vc-reference">Ref. 11472-8 • Disponibilidade a confirmar</p></article></div><div id="vc-slide-tools" class="vc-slide-tools" hidden><button type="button" id="vc-slide-prev" aria-label="Carta anterior">←</button><span id="vc-slide-position" aria-live="polite">1 / 50</span><button type="button" id="vc-slide-next" aria-label="Próxima carta">→</button></div><div class="vc-pages" hidden><button type="button" id="vc-prev" aria-label="Página anterior" disabled>← Anterior</button><span id="vc-page" aria-live="polite">1 / 1</span><button type="button" id="vc-next" aria-label="Próxima página" disabled>Próxima →</button></div>
+<noscript><p class="vc-note">Todas as cartas estão disponíveis para consulta abaixo. Ative o JavaScript para usar filtros e o carrossel.</p></noscript>
 </div></section>
 <section class="section credit-simulator" id="simulador" aria-labelledby="sim-title"><div class="container"><div class="section-head"><div><p class="kicker">SIMULADOR VORIAN</p><h2 id="sim-title">Quanto custa a sua <em>próxima conquista?</em></h2></div><p class="section-aside">Escolha o crédito desejado e explore um cenário ilustrativo de compra de cota contemplada.</p></div><div class="credit-sim-grid">
 <div class="credit-sim-controls"><p class="kicker">01 / PERSONALIZE</p><label for="sim-credit">Valor da carta de crédito (R$)</label><div class="sim-money"><span aria-hidden="true">R$</span><input id="sim-credit" type="number" min="50000" max="5000000" step="1" value="300000" inputmode="numeric"></div><input type="range" class="sim-range" id="sim-range" min="50000" max="5000000" step="10000" value="300000" aria-label="Ajustar valor da carta"><div class="sim-range-label"><span>50 mil</span><span>5 milhões</span></div><div class="sim-presets"><button type="button" data-credit="100000" aria-pressed="false">100 mil</button><button type="button" data-credit="300000" aria-pressed="true">300 mil</button><button type="button" data-credit="500000" aria-pressed="false">500 mil</button><button type="button" data-credit="1000000" aria-pressed="false">1 milhão</button></div>
@@ -279,4 +413,752 @@ main section[id]{scroll-margin-top:90px}
 <section class="comparison section" id="comparar"><div class="container"><p class="kicker">QUAL CAMINHO FAZ SENTIDO?</p><h2>Consórcio ou financiamento? <em>Depende do seu momento.</em></h2><div class="compare-grid"><article><span class="compare-label">CONSÓRCIO</span><h3>Para quem pode planejar</h3><p>Não possui juros de financiamento, mas tem taxas e reajustes previstos em contrato. A contemplação pode levar tempo.</p><ul><li>Planejamento de médio e longo prazo</li><li>Contemplação por sorteio ou lance</li><li>Taxa de administração e outros encargos</li></ul></article><article><span class="compare-label">FINANCIAMENTO</span><h3>Para quem precisa comprar agora</h3><p>Permite aquisição após aprovação de crédito e conclusão da operação, com juros, encargos e exigências bancárias.</p><ul><li>Possibilidade de aquisição em prazo menor</li><li>Depende de análise e aprovação de crédito</li><li>Juros e custo efetivo total a comparar</li></ul></article></div><p class="compare-disclaimer">Comparação educativa e geral. Custos, elegibilidade, prazos e regras variam conforme instituição e contrato.</p></div></section>
 <section class="trust section"><div class="container trust-grid"><div><p class="kicker">TRANSPARÊNCIA É INEGOCIÁVEL</p><h2>Antes de contratar, <em>confira tudo.</em></h2><p>Uma boa orientação também mostra os limites do produto. Verifique quem administra o grupo, leia as condições, confirme taxas e não confie em promessas de contemplação garantida.</p><a href="https://www.bcb.gov.br/" target="_blank" rel="noopener noreferrer">Consultar o Banco Central ↗</a></div><div class="trust-checklist"><h3>Checklist de uma escolha consciente</h3><ul><li>Administradora autorizada e identificada</li><li>Contrato, taxas e reajustes esclarecidos</li><li>Regras de sorteio, lance e contemplação compreendidas</li><li>Capacidade de pagamento avaliada</li><li>Documentação e transferência verificadas, quando aplicável</li></ul></div></div></section><section class="faq section" id="duvidas"><div class="container faq-grid"><div><p class="kicker">DÚVIDAS FREQUENTES</p><h2>Informação é o primeiro <em>investimento.</em></h2><p>Consórcio é planejamento. Entender as regras faz parte de uma boa decisão.</p></div><div class="faq-list"><details><summary>O consórcio é indicado para quem quer sair do aluguel?<span>+</span></summary><p>Pode ser uma alternativa de planejamento, dependendo do seu orçamento e prazo. Como a contemplação não tem data garantida, é importante avaliar se o modelo atende à sua necessidade de moradia.</p></details><details><summary>Consigo usar consórcio para investir em imóveis?<span>+</span></summary><p>Há planos que permitem adquirir imóveis para investimento, conforme as regras contratuais. A rentabilidade depende do imóvel, custos, mercado e estratégia; não é garantida.</p></details><details><summary>A contemplação é imediata?<span>+</span></summary><p>Não. Em consórcios tradicionais, a contemplação depende de sorteio ou lance, de acordo com as regras do grupo. Em cotas já contempladas, é essencial verificar documentação, transferência e aprovação pela administradora.</p></details><details><summary>Existe taxa de administração?<span>+</span></summary><p>Sim. Planos de consórcio podem incluir taxa de administração, fundo de reserva e outros encargos previstos em contrato. As condições devem ser analisadas antes da adesão.</p></details></div></div></section>
 <section class="contact section" id="contato"><div class="container contact-grid"><div><p class="kicker">O PRIMEIRO PASSO É UMA CONVERSA</p><h2>Conte o que você procura. <em>Vamos avaliar as possibilidades.</em></h2><p>Buscando uma cota contemplada para imóvel? Informe a faixa de crédito, sua disponibilidade financeira e seu prazo. A análise inicial não garante oferta disponível, cessão ou aprovação.</p><div class="contact-note"><span>✦</span> Atendimento realizado por pessoa física. Não sou administradora de consórcios nem representante oficial de uma administradora. Informações e condições devem ser confirmadas com as instituições responsáveis.</div></div><form id="lead-form"><div class="form-heading"><span>PROCURE UMA CARTA CONTEMPLADA</span><span>↗</span></div><label for="nome">Como podemos chamar você?<input id="nome" name="nome" autocomplete="name" required maxlength="100" placeholder="Seu nome"></label><label for="objetivo">Qual é o seu objetivo?<select id="objetivo" name="objetivo" required><option value="">Selecione uma opção</option><option>Sair do aluguel</option><option>Conquistar meu primeiro imóvel</option><option>Comprar outro imóvel</option><option>Comprar um carro</option><option>Comprar uma moto</option><option>Comprar outro veículo</option><option>Investir e construir patrimônio</option><option>Entender as possibilidades</option></select></label><label for="credito">Qual faixa de crédito você considera?<select id="credito" name="credito" required><option value="">Selecione uma faixa</option><option>Até R$ 200 mil</option><option>R$ 200 mil a R$ 400 mil</option><option>R$ 400 mil a R$ 700 mil</option><option>R$ 700 mil a R$ 1 milhão</option><option>Acima de R$ 1 milhão</option><option>Ainda não sei</option></select></label><label for="entrada">Quanto você teria disponível para a entrada e custos iniciais?<select id="entrada" name="entrada" required><option value="">Selecione uma faixa</option><option>Até R$ 20 mil</option><option>R$ 20 mil a R$ 50 mil</option><option>R$ 50 mil a R$ 100 mil</option><option>R$ 100 mil a R$ 250 mil</option><option>Acima de R$ 250 mil</option><option>Prefiro conversar primeiro</option></select></label><label for="prazo">Em quanto tempo pretende comprar?<select id="prazo" name="prazo" required><option value="">Selecione seu prazo</option><option>O mais breve possível</option><option>Em até 3 meses</option><option>De 3 a 12 meses</option><option>Apenas pesquisando</option></select></label><button type="submit" class="button button-primary button-full">Solicitar análise pelo WhatsApp <span>↗</span></button><small>Seus dados são usados somente para iniciar o atendimento. <a href="/privacidade.html">Política de Privacidade</a>.</small></form></div></section></main>
-<footer class="footer"><div class="container footer-top"><a class="logo" href="#inicio"><img class="vorian-logo" src="/vorian-logo.webp" alt="" width="46" height="46"><span>VORIAN<small>ESTRATÉGIA PATRIMONIAL</small></span></a><p>Conquistas começam com visão.<br>Patrimônio se constrói com estratégia.</p><a class="footer-up" href="#inicio" aria-label="Voltar ao topo">↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Vorian • projeto pessoal de Rayque em validação.</span><span>Atendimento independente, sem vínculo anunciado com administradoras. Consórcios não garantem contemplação imediata nem rentabilidade.</span><a href="/privacidade.html">Privacidade</a></div></footer><a class="whatsapp-float" href="https://wa.me/5533998729621?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20meu%20planejamento%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 .8A15.1 15.1 0 0 0 3 23.7L.9 31l7.5-2A15.2 15.2 0 1 0 16 .8Zm0 27.6a12.3 12.3 0 0 1-6.3-1.7l-.5-.3-4.4 1.2 1.2-4.2-.3-.5A12.4 12.4 0 1 1 16 28.4Zm6.8-9.2c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2.1-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.5 3.8 1.7 4c.2.3 2.9 4.5 7 6.3 1 .4 1.8.7 2.4.9 1 .3 1.9.3 2.6.2.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/></svg><span class="whatsapp-tooltip">Fale comigo</span></a><script src="/config.js?v=20261204-2"></script><script src="/app.js?v=20261207-2"></script><script src="/interactive.js?v=20261204-2" defer></script><script src="/motion.js?v=20261204-2" defer></script><script src="/catalog-data.js?v=20261207-1" defer></script><script src="/catalog.js?v=20261207-3" defer></script></body></html>
+<footer class="footer"><div class="container footer-top"><a class="logo" href="#inicio"><img class="vorian-logo" src="/vorian-logo.webp" alt="" width="46" height="46"><span>VORIAN<small>ESTRATÉGIA PATRIMONIAL</small></span></a><p>Conquistas começam com visão.<br>Patrimônio se constrói com estratégia.</p><a class="footer-up" href="#inicio" aria-label="Voltar ao topo">↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Vorian • projeto pessoal de Rayque em validação.</span><span>Atendimento independente, sem vínculo anunciado com administradoras. Consórcios não garantem contemplação imediata nem rentabilidade.</span><a href="/privacidade.html">Privacidade</a></div></footer><a class="whatsapp-float" href="https://wa.me/5533998729621?text=Ol%C3%A1%21%20Quero%20conversar%20sobre%20meu%20planejamento%20imobili%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 .8A15.1 15.1 0 0 0 3 23.7L.9 31l7.5-2A15.2 15.2 0 1 0 16 .8Zm0 27.6a12.3 12.3 0 0 1-6.3-1.7l-.5-.3-4.4 1.2 1.2-4.2-.3-.5A12.4 12.4 0 1 1 16 28.4Zm6.8-9.2c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2.1-.5 0-.7l-1.2-2.9c-.3-.7-.6-.6-.8-.6h-.7c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.3s1.5 3.8 1.7 4c.2.3 2.9 4.5 7 6.3 1 .4 1.8.7 2.4.9 1 .3 1.9.3 2.6.2.8-.1 2.2-.9 2.5-1.8.3-.9.3-1.7.2-1.8-.1-.2-.4-.3-.8-.5Z"/></svg><span class="whatsapp-tooltip">Fale comigo</span></a><script src="/config.js?v=20261204-2"></script><script src="/app.js?v=20261207-2"></script><script src="/interactive.js?v=20261204-2" defer></script><script src="/motion.js?v=20261204-2" defer></script><script id="vorian-catalog-data">window.VORIAN_CATALOG = Object.freeze({snapshot:"2026-12-07",cards:[
+  {
+    "rank": 1,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11418-8",
+    "credit": 25000,
+    "entry": 7075,
+    "fee": null,
+    "term": 37,
+    "payment": 830,
+    "balance": 30710,
+    "insurance": null
+  },
+  {
+    "rank": 2,
+    "segment": "Veículo",
+    "administrator": "Volkswagen",
+    "code": "U6967L",
+    "credit": 55890,
+    "entry": 20576.7,
+    "fee": 700,
+    "term": 72,
+    "payment": 922.9,
+    "balance": 66448.8,
+    "insurance": null
+  },
+  {
+    "rank": 3,
+    "segment": "Veículo",
+    "administrator": "Volkswagen",
+    "code": "U3366E",
+    "credit": 62650,
+    "entry": 24379.5,
+    "fee": 1564,
+    "term": 58,
+    "payment": 1028,
+    "balance": 59624,
+    "insurance": null
+  },
+  {
+    "rank": 4,
+    "segment": "Veículo",
+    "administrator": "Serello",
+    "code": "Y7775Z",
+    "credit": 81111,
+    "entry": 34067.22,
+    "fee": 1010,
+    "term": 93,
+    "payment": 811,
+    "balance": 75423,
+    "insurance": 50
+  },
+  {
+    "rank": 5,
+    "segment": "Veículo",
+    "administrator": "HS Consórcios",
+    "code": "H5466J",
+    "credit": 100191,
+    "entry": 41906.69,
+    "fee": 1600,
+    "term": 77,
+    "payment": 1510,
+    "balance": 116270,
+    "insurance": 102.45
+  },
+  {
+    "rank": 6,
+    "segment": "Imóvel",
+    "administrator": "União Catarinense",
+    "code": "E5657Y",
+    "credit": 109239,
+    "entry": 41513.78,
+    "fee": 1059,
+    "term": 220,
+    "payment": 552,
+    "balance": 121440,
+    "insurance": 77
+  },
+  {
+    "rank": 7,
+    "segment": "Imóvel",
+    "administrator": "CNP Consórcio",
+    "code": "V5978B",
+    "credit": 159217,
+    "entry": 60504.34,
+    "fee": 1562,
+    "term": 182,
+    "payment": 1015,
+    "balance": 184730,
+    "insurance": null
+  },
+  {
+    "rank": 8,
+    "segment": "Imóvel",
+    "administrator": "CNP Consórcio",
+    "code": "P9254R",
+    "credit": 212457,
+    "entry": 80735.14,
+    "fee": 2083,
+    "term": 182,
+    "payment": 1386,
+    "balance": 252252,
+    "insurance": null
+  },
+  {
+    "rank": 9,
+    "segment": "Imóvel",
+    "administrator": "Sicoob Consórcios",
+    "code": "B2277V",
+    "credit": 221000,
+    "entry": 88530,
+    "fee": 450,
+    "term": 212,
+    "payment": 1230,
+    "balance": 260760,
+    "insurance": null
+  },
+  {
+    "rank": 10,
+    "segment": "Imóvel",
+    "administrator": "Magalu",
+    "code": "K8485Y",
+    "credit": 341348,
+    "entry": 143367.96,
+    "fee": 3384,
+    "term": 168,
+    "payment": 2215,
+    "balance": 372120,
+    "insurance": null
+  },
+  {
+    "rank": 11,
+    "segment": "Imóvel",
+    "administrator": "Gazin",
+    "code": "G6293Z",
+    "credit": 55147,
+    "entry": 21507.94,
+    "fee": 552,
+    "term": 98,
+    "payment": 578,
+    "balance": 56644,
+    "insurance": 44
+  },
+  {
+    "rank": 12,
+    "segment": "Imóvel",
+    "administrator": "Santander",
+    "code": "W4764W",
+    "credit": 71863,
+    "entry": 30183.26,
+    "fee": 600,
+    "term": 210,
+    "payment": 358,
+    "balance": 75180,
+    "insurance": null
+  },
+  {
+    "rank": 13,
+    "segment": "Imóvel",
+    "administrator": "HS Consórcios",
+    "code": "G2692U",
+    "credit": 63940,
+    "entry": 24737.9,
+    "fee": 1000,
+    "term": 142,
+    "payment": 520,
+    "balance": 73840,
+    "insurance": 40.69
+  },
+  {
+    "rank": 14,
+    "segment": "Imóvel",
+    "administrator": "Sicredi",
+    "code": "D4253M",
+    "credit": 100000,
+    "entry": 41000,
+    "fee": 1000,
+    "term": 176,
+    "payment": 638,
+    "balance": 112288,
+    "insurance": 60
+  },
+  {
+    "rank": 15,
+    "segment": "Imóvel",
+    "administrator": "Santander",
+    "code": "A8235R",
+    "credit": 162477,
+    "entry": 68239.54,
+    "fee": 1564,
+    "term": 178,
+    "payment": 986,
+    "balance": 175508,
+    "insurance": null
+  },
+  {
+    "rank": 16,
+    "segment": "Imóvel",
+    "administrator": "Sicoob",
+    "code": "11203-8",
+    "credit": 157000,
+    "entry": 66920,
+    "fee": null,
+    "term": 184,
+    "payment": 944,
+    "balance": 173696,
+    "insurance": null
+  },
+  {
+    "rank": 17,
+    "segment": "Imóvel",
+    "administrator": "Caixa XS5",
+    "code": "B2389B",
+    "credit": 169400,
+    "entry": 66623,
+    "fee": null,
+    "term": 176,
+    "payment": 1109,
+    "balance": 195184,
+    "insurance": null
+  },
+  {
+    "rank": 18,
+    "segment": "Imóvel",
+    "administrator": "Magalu",
+    "code": "W5937A",
+    "credit": 202855,
+    "entry": 83171.1,
+    "fee": 2210,
+    "term": 164,
+    "payment": 1264,
+    "balance": 207296,
+    "insurance": 45
+  },
+  {
+    "rank": 19,
+    "segment": "Imóvel",
+    "administrator": "Magalu",
+    "code": "N3639M",
+    "credit": 229145,
+    "entry": 98532.9,
+    "fee": 2500,
+    "term": 190,
+    "payment": 1255,
+    "balance": 238450,
+    "insurance": null
+  },
+  {
+    "rank": 20,
+    "segment": "Imóvel",
+    "administrator": "União Catarinense",
+    "code": "Z7337U",
+    "credit": 240202,
+    "entry": 91704.04,
+    "fee": 3325,
+    "term": 214,
+    "payment": 1413,
+    "balance": 302382,
+    "insurance": 248
+  },
+  {
+    "rank": 21,
+    "segment": "Imóvel",
+    "administrator": "Magalu",
+    "code": "H2725J",
+    "credit": 371215,
+    "entry": 159624.3,
+    "fee": 3730,
+    "term": 221,
+    "payment": 1917,
+    "balance": 423657,
+    "insurance": null
+  },
+  {
+    "rank": 22,
+    "segment": "Imóvel",
+    "administrator": "Porto Seguro",
+    "code": "V9872L",
+    "credit": 335200,
+    "entry": 147488,
+    "fee": 3352,
+    "term": 162,
+    "payment": 2253,
+    "balance": 364986,
+    "insurance": 114
+  },
+  {
+    "rank": 23,
+    "segment": "Imóvel",
+    "administrator": "Magalu",
+    "code": "Y2275R",
+    "credit": 382352,
+    "entry": 164411.04,
+    "fee": 3755,
+    "term": 195,
+    "payment": 2224,
+    "balance": 433680,
+    "insurance": 130
+  },
+  {
+    "rank": 24,
+    "segment": "Imóvel",
+    "administrator": "Santander",
+    "code": "11417-8",
+    "credit": 339000,
+    "entry": 139940,
+    "fee": null,
+    "term": 150,
+    "payment": 2554,
+    "balance": 383100,
+    "insurance": null
+  },
+  {
+    "rank": 25,
+    "segment": "Imóvel",
+    "administrator": "Caixa XS5",
+    "code": "11549-8",
+    "credit": 350000,
+    "entry": 160000,
+    "fee": null,
+    "term": 149,
+    "payment": 2361.2,
+    "balance": 351818.8,
+    "insurance": null
+  },
+  {
+    "rank": 26,
+    "segment": "Imóvel",
+    "administrator": "Porto Seguro",
+    "code": "Y9524T",
+    "credit": 506708,
+    "entry": 222953.16,
+    "fee": 5000,
+    "term": 188,
+    "payment": 3204,
+    "balance": 602352,
+    "insurance": null
+  },
+  {
+    "rank": 27,
+    "segment": "Imóvel",
+    "administrator": "Primo Rossi",
+    "code": "W9436R",
+    "credit": 688085,
+    "entry": 275661.7,
+    "fee": 6880,
+    "term": 193,
+    "payment": 4098,
+    "balance": 790914,
+    "insurance": null
+  },
+  {
+    "rank": 28,
+    "segment": "Imóvel",
+    "administrator": "Porto Seguro",
+    "code": "L2783J",
+    "credit": 606885,
+    "entry": 260962.7,
+    "fee": 6000,
+    "term": 185,
+    "payment": 3684,
+    "balance": 681540,
+    "insurance": 300
+  },
+  {
+    "rank": 29,
+    "segment": "Imóvel",
+    "administrator": "Caixa",
+    "code": "11339-8",
+    "credit": 1062500,
+    "entry": 479550,
+    "fee": null,
+    "term": 143,
+    "payment": 7455,
+    "balance": 1066065,
+    "insurance": null
+  },
+  {
+    "rank": 30,
+    "segment": "Imóvel",
+    "administrator": "Caixa",
+    "code": "11568-8",
+    "credit": 1400000,
+    "entry": 629800,
+    "fee": null,
+    "term": 143,
+    "payment": 9740,
+    "balance": 1392820,
+    "insurance": null
+  },
+  {
+    "rank": 31,
+    "segment": "Veículo",
+    "administrator": "Caixa XS5",
+    "code": "J8888N",
+    "credit": 13173.44,
+    "entry": 5694.89,
+    "fee": 88.43,
+    "term": 29,
+    "payment": 299.69,
+    "balance": 8691.01,
+    "insurance": null
+  },
+  {
+    "rank": 32,
+    "segment": "Veículo",
+    "administrator": "Itaú",
+    "code": "L8755T",
+    "credit": 25400,
+    "entry": 10462,
+    "fee": null,
+    "term": 36,
+    "payment": 578,
+    "balance": 20808,
+    "insurance": null
+  },
+  {
+    "rank": 33,
+    "segment": "Veículo",
+    "administrator": "Magalu",
+    "code": "N9768G",
+    "credit": 25300,
+    "entry": 10659,
+    "fee": null,
+    "term": 56,
+    "payment": 417,
+    "balance": 23352,
+    "insurance": null
+  },
+  {
+    "rank": 34,
+    "segment": "Veículo",
+    "administrator": "Itaú",
+    "code": "Y8856V",
+    "credit": 29100,
+    "entry": 10773,
+    "fee": null,
+    "term": 47,
+    "payment": 643,
+    "balance": 30221,
+    "insurance": null
+  },
+  {
+    "rank": 35,
+    "segment": "Veículo",
+    "administrator": "Porto Seguro",
+    "code": "H7463W",
+    "credit": 52130,
+    "entry": 21373.6,
+    "fee": 525,
+    "term": 67,
+    "payment": 783,
+    "balance": 52461,
+    "insurance": 22
+  },
+  {
+    "rank": 36,
+    "segment": "Veículo",
+    "administrator": "MyCon",
+    "code": "9342-8",
+    "credit": 43338,
+    "entry": 18506.83,
+    "fee": null,
+    "term": 62,
+    "payment": 714.3,
+    "balance": 44286.6,
+    "insurance": null
+  },
+  {
+    "rank": 37,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11463-8",
+    "credit": 59000,
+    "entry": 12865,
+    "fee": null,
+    "term": 29,
+    "payment": 2416,
+    "balance": 70064,
+    "insurance": null
+  },
+  {
+    "rank": 38,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11464-8",
+    "credit": 72000,
+    "entry": 26320,
+    "fee": null,
+    "term": 39,
+    "payment": 1688,
+    "balance": 65832,
+    "insurance": null
+  },
+  {
+    "rank": 39,
+    "segment": "Veículo",
+    "administrator": "Porto Seguro",
+    "code": "J9969C",
+    "credit": 64912,
+    "entry": 26614.24,
+    "fee": 625,
+    "term": 65,
+    "payment": 1088,
+    "balance": 70720,
+    "insurance": null
+  },
+  {
+    "rank": 40,
+    "segment": "Veículo",
+    "administrator": "Bradesco",
+    "code": "11262-8",
+    "credit": 63000,
+    "entry": 33105,
+    "fee": null,
+    "term": 37,
+    "payment": 1263,
+    "balance": 46731,
+    "insurance": null
+  },
+  {
+    "rank": 41,
+    "segment": "Veículo",
+    "administrator": "Porto Seguro",
+    "code": "H5582F",
+    "credit": 73800,
+    "entry": 20914,
+    "fee": null,
+    "term": 32,
+    "payment": 2292,
+    "balance": 73344,
+    "insurance": null
+  },
+  {
+    "rank": 42,
+    "segment": "Veículo",
+    "administrator": "HS Consórcios",
+    "code": "H7839J",
+    "credit": 80031,
+    "entry": 34501.09,
+    "fee": 1200,
+    "term": 78,
+    "payment": 1003,
+    "balance": 78234,
+    "insurance": 68.93
+  },
+  {
+    "rank": 43,
+    "segment": "Veículo",
+    "administrator": "Porto Seguro",
+    "code": "P7237N",
+    "credit": 124400,
+    "entry": 29720,
+    "fee": null,
+    "term": 28,
+    "payment": 4609,
+    "balance": 129052,
+    "insurance": null
+  },
+  {
+    "rank": 44,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11428-8",
+    "credit": 90000,
+    "entry": 18950,
+    "fee": null,
+    "term": 29,
+    "payment": 3733,
+    "balance": 108257,
+    "insurance": null
+  },
+  {
+    "rank": 45,
+    "segment": "Veículo",
+    "administrator": "Porto Seguro",
+    "code": "J3957P",
+    "credit": 86700,
+    "entry": 24202,
+    "fee": null,
+    "term": 33,
+    "payment": 2709,
+    "balance": 89397,
+    "insurance": null
+  },
+  {
+    "rank": 46,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11467-8",
+    "credit": 177000,
+    "entry": 44995,
+    "fee": null,
+    "term": 29,
+    "payment": 6660,
+    "balance": 193140,
+    "insurance": null
+  },
+  {
+    "rank": 47,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11516-8",
+    "credit": 144200,
+    "entry": 53847,
+    "fee": null,
+    "term": 39,
+    "payment": 3375,
+    "balance": 131625,
+    "insurance": null
+  },
+  {
+    "rank": 48,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11435-8",
+    "credit": 170000,
+    "entry": 38750,
+    "fee": null,
+    "term": 25,
+    "payment": 8208,
+    "balance": 205200,
+    "insurance": null
+  },
+  {
+    "rank": 49,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11470-8",
+    "credit": 265500,
+    "entry": 64092.5,
+    "fee": null,
+    "term": 29,
+    "payment": 10105,
+    "balance": 293045,
+    "insurance": null
+  },
+  {
+    "rank": 50,
+    "segment": "Veículo",
+    "administrator": "Caixa",
+    "code": "11472-8",
+    "credit": 295000,
+    "entry": 74125,
+    "fee": null,
+    "term": 29,
+    "payment": 11025,
+    "balance": 319725,
+    "insurance": null
+  }
+]});
+</script><script id="vorian-catalog-script">(()=>{
+"use strict";
+const root=document.querySelector("#cartas");
+if(!root)return;
+const data=window.VORIAN_CATALOG;
+const grid=root.querySelector("#vc-grid"),status=root.querySelector("#vc-status"),filters=root.querySelector("#vc-filters");
+if(!data||!Array.isArray(data.cards)){status.textContent="Catálogo temporariamente indisponível. Entre em contato.";return;}
+const money=new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"});
+const br=n=>money.format(n);
+const phone=String((window.SITE_CONFIG||{}).WHATSAPP||"").replace(/\D/g,"");
+const $=id=>root.querySelector("#"+id);
+const logos=(window.SITE_CONFIG||{}).ADMINISTRATOR_LOGOS||{};
+const cards=data.cards.filter(c=>c&&/^[A-Z0-9-]+$/i.test(c.code)&&["Imóvel","Veículo"].includes(c.segment)&&[c.credit,c.entry,c.payment,c.term,c.balance].every(n=>Number.isFinite(n)&&n>=0));
+const size=9;let page=0,mode="grid",slide=0,paintPending=false;
+function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;}
+function metrics(entries){const dl=el("dl","vc-metrics");entries.forEach(([label,value])=>{const row=el("div");row.append(el("dt","",label),el("dd","",value));dl.append(row)});return dl;}
+function link(c){return location.origin+location.pathname+"#carta-"+c.code;}
+function detail(c){
+ const a=el("article","vc-card");a.id="carta-"+c.code;
+ const head=el("div","vc-card-head"),brand=el("div","vc-brand",c.administrator);
+ if(typeof logos[c.administrator]==="string"&&/^\/(?!\/)[a-z0-9_./-]+$/i.test(logos[c.administrator])){const img=el("img");img.alt="";img.src=logos[c.administrator];img.addEventListener("error",()=>img.remove());brand.prepend(img);}
+ head.append(brand,el("span","vc-segment",c.segment));a.append(head,el("p","vc-credit-label","Crédito anunciado"),el("h3","vc-credit",br(c.credit)));
+ a.append(metrics([["Entrada",br(c.entry)],["Parcelamento",c.term+" × "+br(c.payment)],["Transferência",c.fee===null?"A consultar":br(c.fee)]]));
+ const d=el("details");d.append(el("summary","","Ver saldo e condições"),metrics([["Saldo devedor informado",br(c.balance)],["Entrada + taxa conhecida",c.fee===null?"A consultar":br(c.entry+c.fee)],["Custo nominal parcial",br(c.entry+c.balance+(c.fee??0))],["Seguro informado",c.insurance===null?"A consultar":br(c.insurance)],["Código",c.code]]));
+ d.append(el("p","","Condições da seleção de 07/12/2026. O custo nominal parcial soma entrada, saldo informado e taxa conhecida; não inclui reajustes futuros nem despesas não informadas. Confirme taxas, seguros, contemplação e aprovação da transferência."));
+ a.append(d);
+ const actions=el("div","vc-card-actions"),interest=el("a","vc-interest","Tenho interesse");
+ const msg="Olá, Priscila! Vi a carta "+c.code+" da "+c.administrator+" ("+c.segment+") no site da Vorian.\nCrédito anunciado: "+br(c.credit)+"\nEntrada anunciada: "+br(c.entry)+"\nParcelas informadas: "+c.term+" × "+br(c.payment)+"\nGostaria de confirmar a disponibilidade e as condições atuais.";
+ interest.href=phone?"https://wa.me/"+phone+"?text="+encodeURIComponent(msg):"#contato";if(phone){interest.target="_blank";interest.rel="noopener noreferrer";}interest.addEventListener("click",()=>{if(Array.isArray(window.dataLayer))window.dataLayer.push({event:"vorian_card_interest",card_code:c.code,card_segment:c.segment,card_credit:c.credit});});
+ const share=el("button","vc-share","Compartilhar");share.type="button";share.setAttribute("aria-label","Compartilhar carta "+c.code);
+ share.addEventListener("click",async()=>{try{if(navigator.share){await navigator.share({title:"Vorian — carta "+c.code,url:link(c)});return;}if(navigator.clipboard){await navigator.clipboard.writeText(link(c));share.textContent="Link copiado";return;}window.prompt("Copie o link da carta:",link(c));}catch(e){if(e.name!=="AbortError")window.prompt("Copie o link da carta:",link(c));}});
+ actions.append(interest,share);a.append(actions,el("p","vc-reference","Ref. "+c.code+" • Disponibilidade a confirmar"));return a;
+}
+const admin=$("vc-admin");[...new Set(cards.map(c=>c.administrator))].sort((a,b)=>a.localeCompare(b,"pt-BR")).forEach(name=>{const opt=el("option","",name);opt.value=name;admin.append(opt)});
+function number(id){const val=$(id).value.trim();return val===""?null:Number(val);}
+function matching(){
+ const segment=$("vc-segment").value,administrator=admin.value,min=number("vc-min"),max=number("vc-max"),entry=number("vc-entry"),payment=number("vc-payment");const norm=v=>v.toLocaleLowerCase("pt-BR").normalize("NFD").replace(/[\u0300-\u036f]/g,"");const q=norm($("vc-query").value.trim()).split(/\s+/).filter(Boolean);
+ let out=cards.filter(c=>q.every(word=>norm(c.administrator+" "+c.code+" "+c.segment).includes(word))&&(!segment||c.segment===segment)&&(!administrator||c.administrator===administrator)&&(min===null||c.credit>=min)&&(max===null||c.credit<=max)&&(entry===null||c.entry+(c.fee??0)<=entry)&&(payment===null||c.payment<=payment));
+ const order=$("vc-sort").value;
+ out.sort((a,b)=>order==="credit-asc"?a.credit-b.credit:order==="credit-desc"?b.credit-a.credit:order==="entry"?a.entry-b.entry:order==="payment"?a.payment-b.payment:a.rank-b.rank);
+ return out;
+}
+const prevSlide=$("vc-slide-prev"),nextSlide=$("vc-slide-next"),slideTools=$("vc-slide-tools"),pagesEl=root.querySelector(".vc-pages");
+const categoryButtons=[...root.querySelectorAll("[data-vc-category]")];
+$("vc-count-all").textContent=cards.length+" cartas";
+$("vc-count-property").textContent=cards.filter(c=>c.segment==="Imóvel").length+" cartas";
+$("vc-count-vehicle").textContent=cards.filter(c=>c.segment==="Veículo").length+" cartas";
+const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function carouselCards(){return [...grid.querySelectorAll(".vc-card")];}
+function updateSlide(){
+ paintPending=false;if(mode!=="3d")return;
+ const nodes=carouselCards(),center=grid.getBoundingClientRect().left+grid.clientWidth/2;
+ let best=Infinity,active=0;
+ nodes.forEach((n,i)=>{const r=n.getBoundingClientRect(),dist=Math.abs(r.left+r.width/2-center);if(dist<best){best=dist;active=i;}});
+ slide=active;nodes.forEach((n,i)=>{n.classList.toggle("vc-active",i===active);n.classList.toggle("vc-left",i<active);n.classList.toggle("vc-right",i>active);});
+ prevSlide.disabled=!nodes.length||active===0;nextSlide.disabled=!nodes.length||active===nodes.length-1;
+ $("vc-slide-position").textContent=nodes.length?(active+1)+" / "+nodes.length:"0 / 0";
+}
+function goSlide(index,instant=false){
+ const nodes=carouselCards();if(!nodes.length)return;
+ const n=nodes[Math.max(0,Math.min(index,nodes.length-1))];
+ const x=n.offsetLeft-(grid.clientWidth-n.offsetWidth)/2;
+ grid.scrollTo({left:Math.max(0,x),behavior:instant||reduced()?"instant":"smooth"});
+ if(instant)requestAnimationFrame(updateSlide);
+}
+function render(focusCode){
+ const out=matching(),pages=Math.max(1,Math.ceil(out.length/size)),isCarousel=mode==="3d";
+ if(focusCode){const i=out.findIndex(c=>c.code===focusCode);if(i>=0){page=Math.floor(i/size);slide=i;}}
+ page=Math.max(0,Math.min(page,pages-1));
+ const fragment=document.createDocumentFragment();
+ categoryButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.vcCategory===$("vc-segment").value)));
+ status.textContent=out.length+" de "+cards.length+" cartas na seleção"+(number("vc-entry")!==null?" • Taxas não informadas ainda precisam ser verificadas":"");
+ if(!out.length){fragment.append(el("p","vc-empty","Nenhuma carta encontrada. Ajuste os filtros ou fale com a Vorian para consultar outras opções."));}
+ else (isCarousel?out:out.slice(page*size,(page+1)*size)).forEach(c=>fragment.append(detail(c)));
+ grid.classList.toggle("vc-list",mode==="list");grid.classList.toggle("vc-carousel",isCarousel);grid.replaceChildren(fragment);
+ slideTools.hidden=!isCarousel;pagesEl.hidden=isCarousel;
+ $("vc-prev").disabled=page===0;$("vc-next").disabled=page>=pages-1;$("vc-page").textContent=(page+1)+" / "+pages;
+ if(isCarousel){slide=focusCode?out.findIndex(c=>c.code===focusCode):0;goSlide(slide,true);requestAnimationFrame(updateSlide);}
+ if(focusCode){const a=document.getElementById("carta-"+focusCode);if(a){a.querySelector("details").open=true;requestAnimationFrame(()=>{if(isCarousel)goSlide(slide,true);a.scrollIntoView({block:"center",inline:"center",behavior:"instant"});});}}
+}
+function refresh(){if(!filters.reportValidity())return;const min=number("vc-min"),max=number("vc-max");if(min!==null&&max!==null&&min>max){$("vc-max").setCustomValidity("O crédito máximo deve ser maior ou igual ao mínimo.");filters.reportValidity();return;}page=0;render();}
+filters.addEventListener("input",e=>{if(e.target.id==="vc-min"||e.target.id==="vc-max")$("vc-max").setCustomValidity("");if(e.target.id==="vc-query")refresh();});
+filters.addEventListener("submit",e=>{e.preventDefault();refresh();});
+filters.addEventListener("change",refresh);
+$("vc-clear").addEventListener("click",()=>{filters.reset();$("vc-max").setCustomValidity("");page=0;render();});
+categoryButtons.forEach(b=>b.addEventListener("click",()=>{$("vc-segment").value=b.dataset.vcCategory;refresh();}));
+$("vc-prev").addEventListener("click",()=>{page--;render();status.scrollIntoView({block:"nearest"});});$("vc-next").addEventListener("click",()=>{page++;render();status.scrollIntoView({block:"nearest"});});
+prevSlide.addEventListener("click",()=>goSlide(slide-1));nextSlide.addEventListener("click",()=>goSlide(slide+1));
+grid.addEventListener("scroll",()=>{if(!paintPending){paintPending=true;requestAnimationFrame(updateSlide);}},{passive:true});
+window.addEventListener("resize",()=>{if(mode==="3d")goSlide(slide,true);},{passive:true});
+grid.addEventListener("keydown",e=>{if(e.target!==grid||mode!=="3d")return;if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();goSlide(slide+(e.key==="ArrowRight"?1:-1));}});
+root.querySelectorAll("[data-vc-mode]").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.vcMode;root.querySelectorAll("[data-vc-mode]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));page=0;render();}));
+function hash(){const m=location.hash.match(/^#carta-([a-z0-9-]+)$/i);if(!m)return false;const c=cards.find(c=>c.code.toLowerCase()===m[1].toLowerCase());if(c){filters.reset();$("vc-max").setCustomValidity("");render(c.code);return true;}render();status.textContent="Carta não encontrada na seleção atual. Consulte nossa equipe para outras opções.";root.scrollIntoView({block:"start"});return true;}
+window.addEventListener("hashchange",hash);if(!hash())render();
+ root.querySelector(".vc-categories").hidden=false;root.querySelector(".vc-switch").hidden=false;$("vc-filter-panel").hidden=false;
+})();
+</script></body></html>
