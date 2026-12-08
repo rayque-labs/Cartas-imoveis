@@ -1,1 +1,1 @@
-window.SITE_CONFIG = Object.freeze({NOME:"Rayque",WHATSAPP:"5533998729621",CIDADE_ATENDIMENTO:"Brasil",EMPRESA_LEGAL:"Projeto pessoal independente — Rayque",CNPJ:"",EMAIL:"",FORM_ENDPOINT:""});
+window.SITE_CONFIG = Object.freeze({NOME:"Rayque",WHATSAPP:"5533998710303",CIDADE_ATENDIMENTO:"Brasil",EMPRESA_LEGAL:"Projeto pessoal independente — Rayque",CNPJ:"",EMAIL:"",FORM_ENDPOINT:""});
