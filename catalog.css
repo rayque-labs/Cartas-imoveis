@@ -71,3 +71,12 @@
 .vc-filters .vc-filter-actions{flex-wrap:wrap}
 @media(max-width:620px){.vc-categories{gap:7px}.vc-categories button{padding:12px 9px;min-height:74px}.vc-categories button span{font-size:11px}.vc-categories button strong{font-size:16px}.vc-carousel{--deck-width:min(330px,calc(100% - 26px));gap:10px;padding:16px max(8px,calc((100% - var(--deck-width))/2))}.vc-carousel .vc-card{min-height:0}.vc-filters label:first-child{grid-column:1/-1}.vc-filters input,.vc-filters select{font-size:16px}.vc-switch{width:100%}.vc-switch button{flex:1}}
 @media(prefers-reduced-motion:reduce){.vc-carousel .vc-card{transform:none!important;opacity:1;transition:none!important}.vc-categories button{transition:none}}
+
+/* Keep each deck card reachable and prevent viewport overflow. */
+.vc-carousel .vc-card{flex-shrink:0;align-self:start}
+.vc-carousel .vc-card .vc-reference{overflow-wrap:anywhere}
+.vc-list .vc-card> .vc-metrics{grid-column:2;grid-row:1/4}
+.vc-list .vc-card details .vc-metrics{grid-column:auto;grid-row:auto}
+.vc-card .vc-interest:focus-visible,.vc-switch button:focus-visible,.vc-slide-tools button:focus-visible{outline:2px solid #f2d18a;outline-offset:3px}
+.vc-section #vc-grid:focus-visible{outline:2px solid #f2d18a;outline-offset:3px}
+@media(max-width:620px){.vc-section .container{width:calc(100% - 28px)}.vc-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.vc-filters label{min-width:0}.vc-filters label:has(#vc-entry){grid-column:1/-1}.vc-filters .vc-filter-actions{grid-column:1/-1}.vc-filters .vc-filter-actions button{flex:1}.vc-carousel .vc-card{max-width:none}.vc-card .vc-share{font-size:12px}.vc-card .vc-interest{min-width:0}.vc-card-actions{flex-wrap:nowrap}}
