@@ -11,7 +11,7 @@ const phone=String((window.SITE_CONFIG||{}).WHATSAPP||"").replace(/\D/g,"");
 const $=id=>root.querySelector("#"+id);
 const logos=(window.SITE_CONFIG||{}).ADMINISTRATOR_LOGOS||{};
 const cards=data.cards.filter(c=>c&&/^[A-Z0-9-]+$/i.test(c.code)&&["Imóvel","Veículo"].includes(c.segment)&&[c.credit,c.entry,c.payment,c.term,c.balance].every(n=>Number.isFinite(n)&&n>=0));
-const size=9;let page=0,mode="3d",slide=0,paintPending=false;
+const size=9;let page=0,mode="grid",slide=0,paintPending=false;
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;}
 function metrics(entries){const dl=el("dl","vc-metrics");entries.forEach(([label,value])=>{const row=el("div");row.append(el("dt","",label),el("dd","",value));dl.append(row)});return dl;}
 function link(c){return location.origin+location.pathname+"#carta-"+c.code;}
@@ -67,11 +67,12 @@ function render(focusCode){
  const out=matching(),pages=Math.max(1,Math.ceil(out.length/size)),isCarousel=mode==="3d";
  if(focusCode){const i=out.findIndex(c=>c.code===focusCode);if(i>=0){page=Math.floor(i/size);slide=i;}}
  page=Math.max(0,Math.min(page,pages-1));
- grid.classList.toggle("vc-list",mode==="list");grid.classList.toggle("vc-carousel",isCarousel);grid.replaceChildren();
+ const fragment=document.createDocumentFragment();
  categoryButtons.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.vcCategory===$("vc-segment").value)));
  status.textContent=out.length+" de "+cards.length+" cartas na seleção"+(number("vc-entry")!==null?" • Taxas não informadas ainda precisam ser verificadas":"");
- if(!out.length){grid.append(el("p","vc-empty","Nenhuma carta encontrada. Ajuste os filtros ou fale com a Vorian para consultar outras opções."));}
- else (isCarousel?out:out.slice(page*size,(page+1)*size)).forEach(c=>grid.append(detail(c)));
+ if(!out.length){fragment.append(el("p","vc-empty","Nenhuma carta encontrada. Ajuste os filtros ou fale com a Vorian para consultar outras opções."));}
+ else (isCarousel?out:out.slice(page*size,(page+1)*size)).forEach(c=>fragment.append(detail(c)));
+ grid.classList.toggle("vc-list",mode==="list");grid.classList.toggle("vc-carousel",isCarousel);grid.replaceChildren(fragment);
  slideTools.hidden=!isCarousel;pagesEl.hidden=isCarousel;
  $("vc-prev").disabled=page===0;$("vc-next").disabled=page>=pages-1;$("vc-page").textContent=(page+1)+" / "+pages;
  if(isCarousel){slide=focusCode?out.findIndex(c=>c.code===focusCode):0;goSlide(slide,true);requestAnimationFrame(updateSlide);}
@@ -91,4 +92,5 @@ grid.addEventListener("keydown",e=>{if(e.target!==grid||mode!=="3d")return;if(e.
 root.querySelectorAll("[data-vc-mode]").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.vcMode;root.querySelectorAll("[data-vc-mode]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));page=0;render();}));
 function hash(){const m=location.hash.match(/^#carta-([a-z0-9-]+)$/i);if(!m)return false;const c=cards.find(c=>c.code.toLowerCase()===m[1].toLowerCase());if(c){filters.reset();$("vc-max").setCustomValidity("");render(c.code);return true;}render();status.textContent="Carta não encontrada na seleção atual. Consulte nossa equipe para outras opções.";root.scrollIntoView({block:"start"});return true;}
 window.addEventListener("hashchange",hash);if(!hash())render();
+ root.querySelector(".vc-categories").hidden=false;root.querySelector(".vc-switch").hidden=false;$("vc-filter-panel").hidden=false;
 })();
